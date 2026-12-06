@@ -18,6 +18,8 @@
 
 最新版本以 [Releases](https://github.com/AXiu920/FlightArchive-Releases/releases) 页面为准。
 
+> **旧版本说明**：v0.1.4 之前的安装包不再提供下载，仅保留更新日志：[flight.42club.net/changelog](https://flight.42club.net/changelog)。
+
 ## 安装
 
 1. 在 Releases 页下载对应版本的 x64 安装包。
