@@ -13,9 +13,10 @@
 | `FlightArchive-<version>-x64-setup.exe` | Windows 10 / 11 x64 安装包 |
 | `FlightArchive-<version>-x64-setup.exe.sha256.txt` | 安装包 SHA-256 校验值 |
 
-> 推荐从本仓库的 Releases 页面下载。不要相信非官方渠道的下载链接。（官网下载：https://flight.42club.net/download）
+> 推荐从本仓库的 Releases 页面或官网下载页下载；请勿使用来源不明的第三方链接。
+> 官网下载：https://flight.42club.net/download
 
-最新版本以 [Releases](https://github.com/AXiu920/FlightArchive-Releases/releases) 页面为准；。
+最新版本以 [Releases](https://github.com/AXiu920/FlightArchive-Releases/releases) 页面为准。
 
 ## 安装
 
@@ -55,7 +56,8 @@
 
 ## 反馈
 
-- 问题反馈 / 授权咨询：ssl2856@outlook.com
+- 问题反馈：请在本仓库提交 [Issue](https://github.com/AXiu920/FlightArchive-Releases/issues)
+- 授权咨询：ssl2856@outlook.com
 - 提交问题时请附上：版本号、Windows 版本、复现步骤；如有日志或截图更好。
 
 ---
